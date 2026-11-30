@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## FormuLens
+- All simulation math lives in src/lib/simulation.ts (pure, tested in simulation.test.ts); components only render it. Why: client-side only, formulas from the brief.
+- Lab state (current formulation, saved A/B) is a localStorage-backed useSyncExternalStore store in src/lib/lab-store.ts. Why: no backend, shared across Lab and Compare.
